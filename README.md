@@ -6,7 +6,7 @@
 ![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)   
 
-> **Business Question:** Which product categories, regions, and time periods are actually driving profit — and which are silently losing money?
+> **Business Question:** Which product categories, regions, and time periods are actually driving profit — and which are silently losing money?  
 
 ---
 
